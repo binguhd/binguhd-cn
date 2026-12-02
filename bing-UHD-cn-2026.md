@@ -1,9 +1,11 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-01 15:46:19 UTC
+> 最后更新：2026-12-02 21:19:41 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-03 | 扎根历史 | 拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures) | ![扎根历史](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261203_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg) |
+| 2026-12-02 | 瓦莱塔的黎明 | 瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images) | ![瓦莱塔的黎明](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261202_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg) |
 | 2026-12-01 | 帝企鹅的家园 | 帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library) | ![帝企鹅的家园](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261201_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg) |
 | 2026-11-30 | 滑移中的斯凯岛 | 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images) | ![滑移中的斯凯岛](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261130_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg) |
 | 2026-11-29 | 掠过海面 | 俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images) | ![掠过海面](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261129_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg) |
