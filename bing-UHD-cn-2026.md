@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-04 00:53:29 UTC
+> 最后更新：2026-12-05 07:22:38 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-05 | 水岸边的生命 | 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images) | ![水岸边的生命](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261205_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg) |
 | 2026-12-04 | 让野外的斑点身影长存 | 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library) | ![让野外的斑点身影长存](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261204_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg) |
 | 2026-12-03 | 扎根历史 | 拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures) | ![扎根历史](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261203_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg) |
 | 2026-12-02 | 瓦莱塔的黎明 | 瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images) | ![瓦莱塔的黎明](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261202_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg) |
