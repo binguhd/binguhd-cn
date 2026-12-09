@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-08 10:45:26 UTC
+> 最后更新：2026-12-09 10:59:35 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-09 | 历史的金色光芒 | 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images) | ![历史的金色光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261209_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) |
 | 2026-12-08 | 北极光之舞 | 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images) | ![北极光之舞](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261208_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg) |
 | 2026-12-07 | 冬日的静谧雪境 | 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock) | ![冬日的静谧雪境](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261207_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) |
 | 2026-12-06 | 童话般的全景 | 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images) | ![童话般的全景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261206_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) |
