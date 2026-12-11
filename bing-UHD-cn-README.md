@@ -12,38 +12,38 @@
 
 ### 🐎 [2026](https://cn.binguhd.com/bing-UHD-cn-2026.html)
 
-| 2026-01-13 | 2026-10-07 | 2026-11-19 | 2026-11-30 |
+| 2026-02-18 | 2026-04-03 | 2026-07-31 | 2026-09-28 |
 | :---: | :---: | :---: | :---: |
-| [苹果韵，旧时光](https://www.bing.com/th?id=OHR.WalesWinter_ZH-CN3692879767_UHD.jpg) | [迷惑不解？沿着小径走](https://www.bing.com/th?id=OHR.ForestofDean_ZH-CN2654753621_UHD.jpg) | [思想在此成形](https://www.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg) | [滑移中的斯凯岛](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg) |
-| [![苹果韵，旧时光](https://www.bing.com/th?id=OHR.WalesWinter_ZH-CN3692879767_320x240.jpg)](https://www.bing.com/th?id=OHR.WalesWinter_ZH-CN3692879767_UHD.jpg) | [![迷惑不解？沿着小径走](https://www.bing.com/th?id=OHR.ForestofDean_ZH-CN2654753621_320x240.jpg)](https://www.bing.com/th?id=OHR.ForestofDean_ZH-CN2654753621_UHD.jpg) | [![思想在此成形](https://www.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_320x240.jpg)](https://www.bing.com/th?id=OHR.KnowledgeSculpture_ZH-CN3168800853_UHD.jpg) | [![滑移中的斯凯岛](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_320x240.jpg)](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg) |
+| [生而自由，永不驯服](https://www.bing.com/th?id=OHR.PrzewalskisHorse_ZH-CN5785609662_UHD.jpg) | [一次挥动桥臂，连接两岸](https://www.bing.com/th?id=OHR.ArmbrugBridge_ZH-CN4600005169_UHD.jpg) | [穿越时光的足迹](https://www.bing.com/th?id=OHR.VirginiaTrail_ZH-CN2299501599_UHD.jpg) | [可览美景的历史胜地](https://www.bing.com/th?id=OHR.AmberHall_ZH-CN1223127100_UHD.jpg) |
+| [![生而自由，永不驯服](https://www.bing.com/th?id=OHR.PrzewalskisHorse_ZH-CN5785609662_320x240.jpg)](https://www.bing.com/th?id=OHR.PrzewalskisHorse_ZH-CN5785609662_UHD.jpg) | [![一次挥动桥臂，连接两岸](https://www.bing.com/th?id=OHR.ArmbrugBridge_ZH-CN4600005169_320x240.jpg)](https://www.bing.com/th?id=OHR.ArmbrugBridge_ZH-CN4600005169_UHD.jpg) | [![穿越时光的足迹](https://www.bing.com/th?id=OHR.VirginiaTrail_ZH-CN2299501599_320x240.jpg)](https://www.bing.com/th?id=OHR.VirginiaTrail_ZH-CN2299501599_UHD.jpg) | [![可览美景的历史胜地](https://www.bing.com/th?id=OHR.AmberHall_ZH-CN1223127100_320x240.jpg)](https://www.bing.com/th?id=OHR.AmberHall_ZH-CN1223127100_UHD.jpg) |
 
 ### 🐍 [2025](https://cn.binguhd.com/bing-UHD-cn-2025.html)
 
-| 2025-01-04 | 2025-07-12 | 2025-09-06 | 2025-12-06 |
+| 2025-03-24 | 2025-06-02 | 2025-07-09 | 2025-07-19 |
 | :---: | :---: | :---: | :---: |
-| [边境天堂](https://www.bing.com/th?id=OHR.VietnamFalls_ZH-CN9659529108_UHD.jpg) | [跟随妈妈的脚步](https://www.bing.com/th?id=OHR.ThomsonGazelle_ZH-CN0413171014_UHD.jpg) | [忙碌的一天](https://www.bing.com/th?id=OHR.RufousHummer_ZH-CN1777072350_UHD.jpg) | [佛罗里达州的生命湿地](https://www.bing.com/th?id=OHR.EvergladesSunrise_ZH-CN2298606730_UHD.jpg) |
-| [![边境天堂](https://www.bing.com/th?id=OHR.VietnamFalls_ZH-CN9659529108_320x240.jpg)](https://www.bing.com/th?id=OHR.VietnamFalls_ZH-CN9659529108_UHD.jpg) | [![跟随妈妈的脚步](https://www.bing.com/th?id=OHR.ThomsonGazelle_ZH-CN0413171014_320x240.jpg)](https://www.bing.com/th?id=OHR.ThomsonGazelle_ZH-CN0413171014_UHD.jpg) | [![忙碌的一天](https://www.bing.com/th?id=OHR.RufousHummer_ZH-CN1777072350_320x240.jpg)](https://www.bing.com/th?id=OHR.RufousHummer_ZH-CN1777072350_UHD.jpg) | [![佛罗里达州的生命湿地](https://www.bing.com/th?id=OHR.EvergladesSunrise_ZH-CN2298606730_320x240.jpg)](https://www.bing.com/th?id=OHR.EvergladesSunrise_ZH-CN2298606730_UHD.jpg) |
+| [高草盛宴](https://www.bing.com/th?id=OHR.ElephantGrass_ZH-CN7110191053_UHD.jpg) | [花的力量](https://www.bing.com/th?id=OHR.EchinaceaButterfly_ZH-CN7877489878_UHD.jpg) | [具有纪念意义的火车站](https://www.bing.com/th?id=OHR.ConstitucionStation_ZH-CN7962568053_UHD.jpg) | [化石、瀑布与林间小径](https://www.bing.com/th?id=OHR.YohoNP_ZH-CN2349599497_UHD.jpg) |
+| [![高草盛宴](https://www.bing.com/th?id=OHR.ElephantGrass_ZH-CN7110191053_320x240.jpg)](https://www.bing.com/th?id=OHR.ElephantGrass_ZH-CN7110191053_UHD.jpg) | [![花的力量](https://www.bing.com/th?id=OHR.EchinaceaButterfly_ZH-CN7877489878_320x240.jpg)](https://www.bing.com/th?id=OHR.EchinaceaButterfly_ZH-CN7877489878_UHD.jpg) | [![具有纪念意义的火车站](https://www.bing.com/th?id=OHR.ConstitucionStation_ZH-CN7962568053_320x240.jpg)](https://www.bing.com/th?id=OHR.ConstitucionStation_ZH-CN7962568053_UHD.jpg) | [![化石、瀑布与林间小径](https://www.bing.com/th?id=OHR.YohoNP_ZH-CN2349599497_320x240.jpg)](https://www.bing.com/th?id=OHR.YohoNP_ZH-CN2349599497_UHD.jpg) |
 
 ### 🐉 [2024](https://cn.binguhd.com/bing-UHD-cn-2024.html)
 
-| 2024-04-23 | 2024-05-24 | 2024-07-21 | 2024-11-09 |
+| 2024-01-03 | 2024-06-14 | 2024-07-09 | 2024-12-31 |
 | :---: | :---: | :---: | :---: |
-| [预订已满！](https://www.bing.com/th?id=OHR.TrinityDublin_ZH-CN7902993255_UHD.jpg) | [一路到顶峰](https://www.bing.com/th?id=OHR.OrdesaNationalPark_ZH-CN8545620273_UHD.jpg) | [香料岛之旅](https://www.bing.com/th?id=OHR.ZanzibarBoats_ZH-CN2915388379_UHD.jpg) | [红尘中的宇宙美景](https://www.bing.com/th?id=OHR.MoroccoMilkyWay_ZH-CN3544344290_UHD.jpg) |
-| [![预订已满！](https://www.bing.com/th?id=OHR.TrinityDublin_ZH-CN7902993255_320x240.jpg)](https://www.bing.com/th?id=OHR.TrinityDublin_ZH-CN7902993255_UHD.jpg) | [![一路到顶峰](https://www.bing.com/th?id=OHR.OrdesaNationalPark_ZH-CN8545620273_320x240.jpg)](https://www.bing.com/th?id=OHR.OrdesaNationalPark_ZH-CN8545620273_UHD.jpg) | [![香料岛之旅](https://www.bing.com/th?id=OHR.ZanzibarBoats_ZH-CN2915388379_320x240.jpg)](https://www.bing.com/th?id=OHR.ZanzibarBoats_ZH-CN2915388379_UHD.jpg) | [![红尘中的宇宙美景](https://www.bing.com/th?id=OHR.MoroccoMilkyWay_ZH-CN3544344290_320x240.jpg)](https://www.bing.com/th?id=OHR.MoroccoMilkyWay_ZH-CN3544344290_UHD.jpg) |
+| [星光璀璨](https://www.bing.com/th?id=OHR.MinnewankaLake_ZH-CN3020982568_UHD.jpg) | [孤独，但不寂寞](https://www.bing.com/th?id=OHR.PeggysCove_ZH-CN4221190894_UHD.jpg) | [千仞高壁](https://www.bing.com/th?id=OHR.TalampayaNP_ZH-CN7905859626_UHD.jpg) | [新年快乐！](https://www.bing.com/th?id=OHR.CANYE24_ZH-CN3884754296_UHD.jpg) |
+| [![星光璀璨](https://www.bing.com/th?id=OHR.MinnewankaLake_ZH-CN3020982568_320x240.jpg)](https://www.bing.com/th?id=OHR.MinnewankaLake_ZH-CN3020982568_UHD.jpg) | [![孤独，但不寂寞](https://www.bing.com/th?id=OHR.PeggysCove_ZH-CN4221190894_320x240.jpg)](https://www.bing.com/th?id=OHR.PeggysCove_ZH-CN4221190894_UHD.jpg) | [![千仞高壁](https://www.bing.com/th?id=OHR.TalampayaNP_ZH-CN7905859626_320x240.jpg)](https://www.bing.com/th?id=OHR.TalampayaNP_ZH-CN7905859626_UHD.jpg) | [![新年快乐！](https://www.bing.com/th?id=OHR.CANYE24_ZH-CN3884754296_320x240.jpg)](https://www.bing.com/th?id=OHR.CANYE24_ZH-CN3884754296_UHD.jpg) |
 
 ### 🐇 [2023](https://cn.binguhd.com/bing-UHD-cn-2023.html)
 
-| 2023-01-06 | 2023-02-02 | 2023-05-18 | 2023-06-21 |
+| 2023-03-27 | 2023-08-02 | 2023-09-13 | 2023-12-16 |
 | :---: | :---: | :---: | :---: |
-| [“群山拥有抚慰和治愈的力量”](https://www.bing.com/th?id=OHR.BlackFell_ZH-CN9224189688_UHD.jpg) | [春天来了](https://www.bing.com/th?id=OHR.GroundhogThree_ZH-CN6720558481_UHD.jpg) | [准备好欢庆吧！](https://www.bing.com/th?id=OHR.SardineBurial_ZH-CN9563091726_UHD.jpg) | [夏日仙境](https://www.bing.com/th?id=OHR.SummerSolstice2023_ZH-CN5038619036_UHD.jpg) |
-| [![“群山拥有抚慰和治愈的力量”](https://www.bing.com/th?id=OHR.BlackFell_ZH-CN9224189688_320x240.jpg)](https://www.bing.com/th?id=OHR.BlackFell_ZH-CN9224189688_UHD.jpg) | [![春天来了](https://www.bing.com/th?id=OHR.GroundhogThree_ZH-CN6720558481_320x240.jpg)](https://www.bing.com/th?id=OHR.GroundhogThree_ZH-CN6720558481_UHD.jpg) | [![准备好欢庆吧！](https://www.bing.com/th?id=OHR.SardineBurial_ZH-CN9563091726_320x240.jpg)](https://www.bing.com/th?id=OHR.SardineBurial_ZH-CN9563091726_UHD.jpg) | [![夏日仙境](https://www.bing.com/th?id=OHR.SummerSolstice2023_ZH-CN5038619036_320x240.jpg)](https://www.bing.com/th?id=OHR.SummerSolstice2023_ZH-CN5038619036_UHD.jpg) |
+| [云雾缭绕的纽约市](https://www.bing.com/th?id=OHR.NYCClouds_ZH-CN2585785154_UHD.jpg) | [大自然色调的调色板](https://www.bing.com/th?id=OHR.CapitolButte_ZH-CN7707972988_UHD.jpg) | [往事的低语](https://www.bing.com/th?id=OHR.HemakutaHill_ZH-CN7438439036_UHD.jpg) | [令人愉悦的忧郁蓝](https://www.bing.com/th?id=OHR.GrandPlaceXmas_ZH-CN8299342316_UHD.jpg) |
+| [![云雾缭绕的纽约市](https://www.bing.com/th?id=OHR.NYCClouds_ZH-CN2585785154_320x240.jpg)](https://www.bing.com/th?id=OHR.NYCClouds_ZH-CN2585785154_UHD.jpg) | [![大自然色调的调色板](https://www.bing.com/th?id=OHR.CapitolButte_ZH-CN7707972988_320x240.jpg)](https://www.bing.com/th?id=OHR.CapitolButte_ZH-CN7707972988_UHD.jpg) | [![往事的低语](https://www.bing.com/th?id=OHR.HemakutaHill_ZH-CN7438439036_320x240.jpg)](https://www.bing.com/th?id=OHR.HemakutaHill_ZH-CN7438439036_UHD.jpg) | [![令人愉悦的忧郁蓝](https://www.bing.com/th?id=OHR.GrandPlaceXmas_ZH-CN8299342316_320x240.jpg)](https://www.bing.com/th?id=OHR.GrandPlaceXmas_ZH-CN8299342316_UHD.jpg) |
 
 ### 🐅 [2022](https://cn.binguhd.com/bing-UHD-cn-2022.html)
 
-| 2022-04-29 | 2022-06-14 | 2022-07-16 | 2022-10-15 |
+| 2022-05-05 | 2022-05-12 | 2022-08-29 | 2022-11-05 |
 | :---: | :---: | :---: | :---: |
-| [潜力惊人的萌芽](https://www.bing.com/th?id=OHR.RedwoodSprout_ZH-CN6224667074_UHD.jpg) | [当地人把这个地方简称为“大都会博物馆”](https://www.bing.com/th?id=OHR.MuseumMile_ZH-CN0641581371_UHD.jpg) | [“薯片鸟”](https://www.bing.com/th?id=OHR.AmericanGoldfinch_ZH-CN2996912015_UHD.jpg) | [国际考古日](https://www.bing.com/th?id=OHR.NaqsheRustam_ZH-CN9695151436_UHD.jpg) |
-| [![潜力惊人的萌芽](https://www.bing.com/th?id=OHR.RedwoodSprout_ZH-CN6224667074_320x240.jpg)](https://www.bing.com/th?id=OHR.RedwoodSprout_ZH-CN6224667074_UHD.jpg) | [![当地人把这个地方简称为“大都会博物馆”](https://www.bing.com/th?id=OHR.MuseumMile_ZH-CN0641581371_320x240.jpg)](https://www.bing.com/th?id=OHR.MuseumMile_ZH-CN0641581371_UHD.jpg) | [![“薯片鸟”](https://www.bing.com/th?id=OHR.AmericanGoldfinch_ZH-CN2996912015_320x240.jpg)](https://www.bing.com/th?id=OHR.AmericanGoldfinch_ZH-CN2996912015_UHD.jpg) | [![国际考古日](https://www.bing.com/th?id=OHR.NaqsheRustam_ZH-CN9695151436_320x240.jpg)](https://www.bing.com/th?id=OHR.NaqsheRustam_ZH-CN9695151436_UHD.jpg) |
+| [这种蓝色多汁的植物就像黄金一样珍贵](https://www.bing.com/th?id=OHR.JaliscoAgave_ZH-CN6612544241_UHD.jpg) | [映湖之美](https://www.bing.com/th?id=OHR.RiverBrathay_ZH-CN2718424663_UHD.jpg) | [像湖一样的大海](https://www.bing.com/th?id=OHR.EstoniaBaltic_ZH-CN0314555299_UHD.jpg) | [重温往日辉煌](https://www.bing.com/th?id=OHR.Trossachs_ZH-CN9299955040_UHD.jpg) |
+| [![这种蓝色多汁的植物就像黄金一样珍贵](https://www.bing.com/th?id=OHR.JaliscoAgave_ZH-CN6612544241_320x240.jpg)](https://www.bing.com/th?id=OHR.JaliscoAgave_ZH-CN6612544241_UHD.jpg) | [![映湖之美](https://www.bing.com/th?id=OHR.RiverBrathay_ZH-CN2718424663_320x240.jpg)](https://www.bing.com/th?id=OHR.RiverBrathay_ZH-CN2718424663_UHD.jpg) | [![像湖一样的大海](https://www.bing.com/th?id=OHR.EstoniaBaltic_ZH-CN0314555299_320x240.jpg)](https://www.bing.com/th?id=OHR.EstoniaBaltic_ZH-CN0314555299_UHD.jpg) | [![重温往日辉煌](https://www.bing.com/th?id=OHR.Trossachs_ZH-CN9299955040_320x240.jpg)](https://www.bing.com/th?id=OHR.Trossachs_ZH-CN9299955040_UHD.jpg) |
 
 ## 🗂️ 目录
 
