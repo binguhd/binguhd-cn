@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-11 14:49:51 UTC
+> 最后更新：2026-12-12 14:37:11 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-12 | 礼赞节日宠儿 | 一品红植株 (© egiadone/Getty Images) | ![礼赞节日宠儿](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261212_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
 | 2026-12-11 | 礼赞大自然的巨人 | 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images) | ![礼赞大自然的巨人](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261211_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) |
 | 2026-12-10 | 荒野的呼吸 | 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library) | ![荒野的呼吸](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261210_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) |
 | 2026-12-09 | 历史的金色光芒 | 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images) | ![历史的金色光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261209_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) |
