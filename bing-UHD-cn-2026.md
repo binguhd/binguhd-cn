@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-13 13:04:57 UTC
+> 最后更新：2026-12-14 13:46:11 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-14 | 观鸟爱好者，集合！ | 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures) | ![观鸟爱好者，集合！](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261214_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) |
 | 2026-12-13 | 身形虽小，强健坚韧 | 夕阳下的冰岛马 (© Jude Limage/Getty Images) | ![身形虽小，强健坚韧](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261213_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg) |
 | 2026-12-12 | 礼赞节日宠儿 | 一品红植株 (© egiadone/Getty Images) | ![礼赞节日宠儿](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261212_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
 | 2026-12-11 | 礼赞大自然的巨人 | 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images) | ![礼赞大自然的巨人](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261211_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) |
