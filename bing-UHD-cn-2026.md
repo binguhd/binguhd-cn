@@ -1,9 +1,11 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-14 13:46:11 UTC
+> 最后更新：2026-12-15 19:23:08 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-16 | 白雪与山辉 | 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy) | ![白雪与山辉](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261216_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) |
+| 2026-12-15 | 黑森林中的璀璨灯火 | 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images) | ![黑森林中的璀璨灯火](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261215_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg) |
 | 2026-12-14 | 观鸟爱好者，集合！ | 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures) | ![观鸟爱好者，集合！](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261214_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) |
 | 2026-12-13 | 身形虽小，强健坚韧 | 夕阳下的冰岛马 (© Jude Limage/Getty Images) | ![身形虽小，强健坚韧](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261213_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg) |
 | 2026-12-12 | 礼赞节日宠儿 | 一品红植株 (© egiadone/Getty Images) | ![礼赞节日宠儿](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261212_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg) |
