@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-16 11:42:07 UTC
+> 最后更新：2026-12-17 05:36:37 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-17 | 沿途皆是风景 | 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus) | ![沿途皆是风景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261217_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) |
 | 2026-12-16 | 白雪与山辉 | 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy) | ![白雪与山辉](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261216_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) |
 | 2026-12-15 | 黑森林中的璀璨灯火 | 圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images) | ![黑森林中的璀璨灯火](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261215_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg) |
 | 2026-12-14 | 观鸟爱好者，集合！ | 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures) | ![观鸟爱好者，集合！](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261214_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg) |
