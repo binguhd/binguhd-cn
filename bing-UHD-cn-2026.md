@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-19 04:54:57 UTC
+> 最后更新：2026-12-20 04:42:53 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-20 | 温暖极夜 | 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock) | ![温暖极夜](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261220_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg) |
 | 2026-12-19 | 黑白相映的冬天 | 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) | ![黑白相映的冬天](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261219_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) |
 | 2026-12-18 | 灵感闪耀的光芒 | 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) | ![灵感闪耀的光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261218_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg) |
 | 2026-12-17 | 沿途皆是风景 | 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus) | ![沿途皆是风景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261217_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) |
