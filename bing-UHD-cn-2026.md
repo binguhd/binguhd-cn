@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - 中文 - 2026
 
-> 最后更新：2026-12-24 05:50:26 UTC
+> 最后更新：2026-12-25 05:41:05 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 | 高清图 |
 | :---: | :---: | :---: | :---: | :---: |
+| 2026-12-25 | 节日快乐！ | 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock) | ![节日快乐！](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261225_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg) |
 | 2026-12-24 | 圣诞节前夜 | 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) | ![圣诞节前夜](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261224_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
 | 2026-12-23 | 披上璀璨灯饰 | 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) | ![披上璀璨灯饰](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261223_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
 | 2026-12-22 | 最长之夜的金色光芒 | 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images) | ![最长之夜的金色光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-cn@main/bing-320-cn-2026/20261222_320_cn.jpg) | [UHD](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) |
